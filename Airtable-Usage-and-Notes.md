@@ -8,6 +8,8 @@ Each table has at least 3 views (views are typically tables with filters applied
 
 All timestamps are in Unix Epoch Time, which is what Slack uses.
 
+## Tables
+
 * #### Affiliations
   * Columns:
     * Name - name of the affiliation; ex - US Veteran
