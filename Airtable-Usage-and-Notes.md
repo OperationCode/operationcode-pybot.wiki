@@ -30,6 +30,7 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
     * Initially Posted On - the date/time the message was initially posted, in UTC
     * Last Posted On - the date/time the message was last posted, in UTC
     * Posted Count - the number of times the problem has been posted
+    * Row ID - auto-incremented integer used to identify specific rows in this table
   * Views: 
     * Grid
     * Valid
