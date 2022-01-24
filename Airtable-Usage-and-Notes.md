@@ -11,16 +11,16 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
 ## Tables
 
 * #### Affiliations
-  * Columns:
+  * ##### Columns:
     * Name - name of the affiliation; ex - US Veteran
     * Slug - snake_cased name; ex - us_veteran; is a formula that snake cases the Name column
     * Description
-  * Views: 
+  * ##### Views: 
     * Grid
     * Valid
     * Fields
 * #### Daily Programmer
-  * Columns:
+  * ##### Columns:
     * Name - name of the affiliation; ex - US Veteran
     * Slug - snake_cased name; ex - us_veteran; is a formula that snake cases the Name column
     * Text - the text of the problem
@@ -31,12 +31,12 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
     * Last Posted On - the date/time the message was last posted, in UTC
     * Posted Count - the number of times the problem has been posted
     * Row ID - auto-incremented integer used to identify specific rows in this table
-  * Views: 
+  * ##### Views: 
     * Grid
     * Valid
     * Fields
 * #### Mentors
-  * Columns:
+  * ##### Columns:
     * Slack Name - the mentor's Slack username, without the @ symbol
     * Full Name
     * Email
@@ -51,12 +51,12 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
     * Code of Conduct Accepted
     * Guidebook Read
     * Row ID - auto-incremented integer used to identify specific rows in this table
-  * Views
+  * ##### Views
     * Main/Grid View
     * Valid
     * Fields
 * #### Mentor Requests
-  * Columns
+  * ##### Columns
     * Slack Name - the mentor's Slack username, without the @ symbol
     * Email
     * Service - what service the mentor is requesting; currently not linked to the Services table but that may change
@@ -70,24 +70,24 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
     * Reset By - Slack username of the user who last reset the claim
     * Reset On - date/time the request was last reset, in UTC
     * Reset Count - number of times the claim has been reset
-  * Views
+  * ##### Views
     * Grid
     * Last Month - rows that have a `Claimed On` column within the last month; used to ensure that specific mentors aren't getting too many requests
     * Fields
 * #### Message Text
-  * Columns
+  * ##### Columns
     * Name - name of the message; i.e. Report Received
     * Slug - snake_cased name; i.e. report_received; is a formula that snake cases the Name column
     * Text - the text of the message
     * Category - the category of the message
-  * Views
+  * ##### Views
     * Grid
     * Valid
     * Valid Mentorship Requests - rows filtered by Valid and Category: mentorship_request
     * Valid User Reports - rows filtered by Valid and Category: user_report
     * Fields
 * #### Scheduled Messages
-  * Columns
+  * ##### Columns
     * Name - name of the message; i.e. Scholarship Links
     * Slug - snake_cased name; i.e. scholarship_links; is a formula that snake cases the Name column
     * Channel - the name of the channel the message should be sent to
@@ -96,26 +96,26 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
     * Frequency - selection of Daily, Weekly, or Monthly
     * Last Sent - date/time when the message was last sent, in UTC; set this initially to the `Initial Date-Time To Send`
     * When To Send - date/time to next send the message, calculated using the `Frequency` and the `Last Sent` date/time
-  * Views
+  * ##### Views
     * Grid
     * Valid
     * Fields
 * #### Services
-  * Columns
+  * ##### Columns
     * Name - name of the affiliation; i.e. Resume Review
     * Slug - snake_cased name; i.e. resume_review; is a formula that snake cases the Name column
     * Description
-  * Views
+  * ##### Views
     * Grid
     * Valid
     * Fields
 * #### Skillsets
-  * Columns
+  * ##### Columns
     * Name - name of the affiliation; i.e. Resume Review
     * Slug - snake_cased name; i.e. resume_review; is a formula that snake cases the Name column
     * Mentors - link to the `Mentors` table with the mentors who have associated themselves with this skill
     * Mentor Requests - link to the `Mentor Requests` table with the mentor requests that have requested this skillset
-  * Views
+  * ##### Views
     * Grid
     * Valid
     * Fields
