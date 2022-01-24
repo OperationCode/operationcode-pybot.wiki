@@ -11,16 +11,16 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
 ## Tables
 
 * #### Affiliations
-  * ##### Columns:
+  * ##### Columns
     * Name - name of the affiliation; ex - US Veteran
     * Slug - snake_cased name; ex - us_veteran; is a formula that snake cases the Name column
     * Description
-  * ##### Views: 
+  * ##### Views 
     * Grid
     * Valid
     * Fields
 * #### Daily Programmer
-  * ##### Columns:
+  * ##### Columns
     * Name - name of the affiliation; ex - US Veteran
     * Slug - snake_cased name; ex - us_veteran; is a formula that snake cases the Name column
     * Text - the text of the problem
@@ -31,12 +31,12 @@ All timestamps are in Unix Epoch Time, which is what Slack uses.
     * Last Posted On - the date/time the message was last posted, in UTC
     * Posted Count - the number of times the problem has been posted
     * Row ID - auto-incremented integer used to identify specific rows in this table
-  * ##### Views: 
+  * ##### Views 
     * Grid
     * Valid
     * Fields
 * #### Mentors
-  * ##### Columns:
+  * ##### Columns
     * Slack Name - the mentor's Slack username, without the @ symbol
     * Full Name
     * Email
